@@ -1,0 +1,43 @@
+In this scenario, your task is to develop a proof of concept for BuyMyHouse, which extends its operation to the financial services, specifically the mortgage market. Your focus should be on the design of the Cloud Database architecture. Here's how you can achieve this:
+1.	Azure Account Setup:
+o	Make sure you have access to an Azure account. If not, sign up for an Azure account and set up the necessary resources.
+2.	Application Components:
+o	Clearly define the components of your application. In this case, it involves managing houses for sale and a mortgage application process. Define the data entities involved, including houses, mortgage applications, and customer financial information.
+3.	Azure Services Selection:
+o	Choose the appropriate Azure services for different components of your application:
+	Azure SQL Database: For storing house listings, customer financial information, and mortgage offer data.
+	Azure Blob Storage: For storing house images.
+	Azure Functions: To handle batch operations, mail sending, and other background tasks.
+	Azure Queues or Service Bus: For managing message queues for asynchronous tasks.
+4.	C# Web API:
+o	Create a C# Web API project that serves as the backend of your application. This API will expose endpoints for managing house listings, handling mortgage applications, and other relevant operations.
+5.	Database Design:
+o	Design the database schema for your application. Create tables for houses, mortgage applications, customer information, and any other necessary entities. Define the relationships between these entities.
+6.	Batch Operations:
+o	Implement Azure Functions to perform batch operations at the end of each day, such as processing mortgage applications and sending emails to customers. You may also use Azure Logic Apps for such tasks.
+7.	Data Storage:
+o	Implement data access methods in your Web API to interact with the Azure SQL Database. This includes creating, reading, updating, and deleting house listings, mortgage applications, and customer data.
+8.	Mortgage Application Workflow:
+o	Implement the mortgage application workflow, where house buyers can enter their financial information. Store this information in the database and generate mortgage offers in an appropriate format. Ensure the security and privacy of customer data.
+9.	Email Notifications:
+o	Use Azure Functions or Azure Logic Apps to send email notifications to customers in the morning, allowing them to view their mortgage application status for a limited time.
+10.	Data Storage and Future Reference:
+o	Store mortgage offers and applicant income data in a way that is secure and compliant with data protection regulations for future reference.
+11.	Database Configuration:
+o	Set up the Azure SQL Database as per your design. Configure it for security, scalability, and performance.
+12.	Testing and Debugging:
+o	Thoroughly test your application, including Azure Functions and database interactions. Ensure that data is stored and retrieved correctly.
+13.	Documentation:
+o	Document your database schema, API endpoints, and how Azure Functions work in your application.
+14.	Deployment:
+o	Deploy your application to Azure using Azure App Service and Azure Functions.
+15.	Monitoring and Scaling:
+o	Implement monitoring solutions and auto-scaling to handle the growth of your application.
+16.	Security and Compliance:
+o	Ensure that your application adheres to security best practices and complies with data protection regulations, especially when handling financial and personal information.
+17.	Backup and Disaster Recovery:
+o	Implement backup and disaster recovery strategies to protect customer data.
+18.	Performance Optimization:
+o	Continuously monitor the performance of your application and optimize it as needed.
+Remember that this is a proof of concept, and it doesn't require a frontend. Your focus should be on demonstrating how the cloud database architecture can support BuyMyHouse's expansion into the mortgage market while ensuring data security and reliability.
+
